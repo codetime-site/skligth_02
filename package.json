@@ -1,0 +1,30 @@
+{
+    "name": "sklight_003",
+    "version": "1.0.0",
+    "description": "Sklight — вторая версия сайта на Stylus, PHP и JavaScript",
+    "keywords": [
+        "stylus",
+        "php",
+        "js"
+    ],
+    "homepage": "https://github.com/codetime-site/skligth_003#readme",
+    "bugs": {
+        "url": "https://github.com/codetime-site/skligth_003/issues"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+ssh://git@github.com/codetime-site/skligth_003.git"
+    },
+    "license": "ISC",
+    "author": "Halil Aliyew",
+    "type": "commonjs",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "stylus": "stylus -c ./src/stylus/start.styl -o ./public_html/wp-content/themes/sklight/assets/css/styles.min.css",
+        "stylus_watch": "stylus -c -w ./src/stylus/start.styl -o ./public_html/wp-content/themes/sklight/assets/css/styles.min.css"
+    },
+    "devDependencies": {
+        "copyfiles": "^2.4.1"
+    }
+}
